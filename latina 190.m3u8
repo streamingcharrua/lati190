@@ -1,0 +1,583 @@
+#EXTM3U
+#EXTINF:0,13C
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02n
+#EXTINF:0,A&E HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00d
+#EXTINF:0,AMC HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a027
+#EXTINF:0,ATRES SERIES HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01x
+#EXTINF:0,AXN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00g
+#EXTINF:0,Animal Planet HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02f
+#EXTINF:0,CHV HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01o
+#EXTINF:0,CNNChile
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03c
+#EXTINF:0,Canal 13 HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00w
+#EXTINF:0,Canal 24 Horas HD+
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03x
+#EXTINF:0,Caracol HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04i
+#EXTINF:0,Cartoon Network HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02b
+#EXTINF:0,Cartoonito
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04p
+#EXTINF:0,Cinecanal HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a026
+#EXTINF:0,Clover
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03z
+#EXTINF:0,Comedy Central HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01z
+#EXTINF:0,De PelŦcula
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03s
+#EXTINF:0,Discovery H&H HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01f
+#EXTINF:0,Discovery HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a014
+#EXTINF:0,Discovery Kids HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01e
+#EXTINF:0,Discovery Theater HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01g
+#EXTINF:0,Discovery World HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a025
+#EXTINF:0,Disney HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01q
+#EXTINF:0,Distrito Comedia
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03a
+#EXTINF:0,E! Entertainment TV
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a033
+#EXTINF:0,E! Entertainment TV
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04q
+#EXTINF:0,E! HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01a
+#EXTINF:0,ESPN 2 HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01v
+#EXTINF:0,ESPN 3 HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01t
+#EXTINF:0,ESPN 4HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a028
+#EXTINF:0,ESPN 5HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01i
+#EXTINF:0,ESPN 6HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01u
+#EXTINF:0,ESPN 7HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01j
+#EXTINF:0,ESPN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01m
+#EXTINF:0,ESPN Premium HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a015
+#EXTINF:0,ETC TV
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00t
+#EXTINF:0,El Gourmet HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a021
+#EXTINF:0,FX HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01l
+#EXTINF:0,Film&Arts
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a035
+#EXTINF:0,Food Network HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01c
+#EXTINF:0,Golden Edge
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a038
+#EXTINF:0,Golden HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a019
+#EXTINF:0,HBO 2
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a043
+#EXTINF:0,HBO 2
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04e
+#EXTINF:0,HBO Family HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a017
+#EXTINF:0,HBO HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a029
+#EXTINF:0,HBO POP HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00j
+#EXTINF:0,HBO Plus
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a039
+#EXTINF:0,HBO Plus
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04f
+#EXTINF:0,HBO XTREME HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a018
+#EXTINF:0,HOLA TV HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01r
+#EXTINF:0,History 2
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a031
+#EXTINF:0,History Channel HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00c
+#EXTINF:0,History Channel HD (clone)
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03p
+#EXTINF:0,ID HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a020
+#EXTINF:0,Kanal D Drama
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03d
+#EXTINF:0,Kanal D Drama HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02a
+#EXTINF:0,La Red HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00n
+#EXTINF:0,La Red HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03w
+#EXTINF:0,Las Estrellas HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03m
+#EXTINF:0,Lifetime
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a037
+#EXTINF:0,Love Nature HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00z
+#EXTINF:0,MEGA HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a023
+#EXTINF:0,MEGA HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04l
+#EXTINF:0,MTV 00s
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01w
+#EXTINF:0,MTV HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a011
+#EXTINF:0,Nat Geo HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a024
+#EXTINF:0,Nick HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00m
+#EXTINF:0,Nick Music
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a034
+#EXTINF:0,Paramount Channel
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04n
+#EXTINF:0,Pasiones HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01p
+#EXTINF:0,RCN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04h
+#EXTINF:0,RCN Novelas
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02l
+#EXTINF:0,REC TV
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03i
+#EXTINF:0,STAR CHANNEL HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03n
+#EXTINF:0,Sony HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00e
+#EXTINF:0,Space HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00h
+#EXTINF:0,TCM
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04t
+#EXTINF:0,TNT HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01s
+#EXTINF:0,TNT Novelas HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04s
+#EXTINF:0,TNT Novelas HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00x
+#EXTINF:0,TNT SPORTS
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04m
+#EXTINF:0,TNT SPORTS
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04g
+#EXTINF:0,TNT Series HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04r
+#EXTINF:0,TNT Series HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01k
+#EXTINF:0,TNT Sports Premiun HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00i
+#EXTINF:0,TVE
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00q
+#EXTINF:0,TVE
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04d
+#EXTINF:0,TVN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01n
+#EXTINF:0,TVN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04j
+#EXTINF:0,Telenovelas
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02k
+#EXTINF:0,Teletrak
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00v
+#EXTINF:0,UNIVERSAL CHANNEL HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01h
+#EXTINF:0,Via X
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00s
+#EXTINF:0,Warner Channel HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00f
+#EXTINF:0,Zona Latina
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04o
+#EXTINF:0,Zona Latina
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00r
+#EXTINF:0,13C
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02n
+#EXTINF:0,A&E HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00d
+#EXTINF:0,AMC HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a027
+#EXTINF:0,ATRES SERIES HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01x
+#EXTINF:0,AXN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00g
+#EXTINF:0,Animal Planet HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02f
+#EXTINF:0,CHV HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01o
+#EXTINF:0,CNNChile
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03c
+#EXTINF:0,Canal 13 HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00w
+#EXTINF:0,Canal 24 Horas HD+
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03x
+#EXTINF:0,Caracol HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04i
+#EXTINF:0,Cartoon Network HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02b
+#EXTINF:0,Cartoonito
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04p
+#EXTINF:0,Cinecanal HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a026
+#EXTINF:0,Clover
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03z
+#EXTINF:0,Comedy Central HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01z
+#EXTINF:0,De PelŦcula
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03s
+#EXTINF:0,Discovery H&H HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01f
+#EXTINF:0,Discovery HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a014
+#EXTINF:0,Discovery Kids HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01e
+#EXTINF:0,Discovery Theater HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01g
+#EXTINF:0,Discovery World HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a025
+#EXTINF:0,Disney HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01q
+#EXTINF:0,Distrito Comedia
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03a
+#EXTINF:0,E! Entertainment TV
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a033
+#EXTINF:0,E! Entertainment TV
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04q
+#EXTINF:0,E! HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01a
+#EXTINF:0,ESPN 2 HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01v
+#EXTINF:0,ESPN 3 HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01t
+#EXTINF:0,ESPN 4HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a028
+#EXTINF:0,ESPN 5HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01i
+#EXTINF:0,ESPN 6HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01u
+#EXTINF:0,ESPN 7HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01j
+#EXTINF:0,ESPN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01m
+#EXTINF:0,ESPN Premium HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a015
+#EXTINF:0,ETC TV
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00t
+#EXTINF:0,El Gourmet HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a021
+#EXTINF:0,FX HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01l
+#EXTINF:0,Film&Arts
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a035
+#EXTINF:0,Food Network HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01c
+#EXTINF:0,Golden Edge
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a038
+#EXTINF:0,Golden HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a019
+#EXTINF:0,HBO 2
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a043
+#EXTINF:0,HBO 2
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04e
+#EXTINF:0,HBO Family HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a017
+#EXTINF:0,HBO HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a029
+#EXTINF:0,HBO POP HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00j
+#EXTINF:0,HBO Plus
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a039
+#EXTINF:0,HBO Plus
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04f
+#EXTINF:0,HBO XTREME HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a018
+#EXTINF:0,HOLA TV HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01r
+#EXTINF:0,History 2
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a031
+#EXTINF:0,History Channel HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00c
+#EXTINF:0,History Channel HD (clone)
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03p
+#EXTINF:0,ID HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a020
+#EXTINF:0,Kanal D Drama
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03d
+#EXTINF:0,Kanal D Drama HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02a
+#EXTINF:0,La Red HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00n
+#EXTINF:0,La Red HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03w
+#EXTINF:0,Las Estrellas HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03m
+#EXTINF:0,Lifetime
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a037
+#EXTINF:0,Love Nature HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00z
+#EXTINF:0,MEGA HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a023
+#EXTINF:0,MEGA HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04l
+#EXTINF:0,MTV 00s
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01w
+#EXTINF:0,MTV HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a011
+#EXTINF:0,Nat Geo HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a024
+#EXTINF:0,Nick HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00m
+#EXTINF:0,Nick Music
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a034
+#EXTINF:0,Paramount Channel
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04n
+#EXTINF:0,Pasiones HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01p
+#EXTINF:0,RCN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04h
+#EXTINF:0,RCN Novelas
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02l
+#EXTINF:0,REC TV
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03i
+#EXTINF:0,STAR CHANNEL HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a03n
+#EXTINF:0,Sony HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00e
+#EXTINF:0,Space HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00h
+#EXTINF:0,TCM
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04t
+#EXTINF:0,TNT HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01s
+#EXTINF:0,TNT Novelas HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04s
+#EXTINF:0,TNT Novelas HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00x
+#EXTINF:0,TNT SPORTS
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04m
+#EXTINF:0,TNT SPORTS
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04g
+#EXTINF:0,TNT Series HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04r
+#EXTINF:0,TNT Series HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01k
+#EXTINF:0,TNT Sports Premiun HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00i
+#EXTINF:0,TVE
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00q
+#EXTINF:0,TVE
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04d
+#EXTINF:0,TVN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01n
+#EXTINF:0,TVN HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04j
+#EXTINF:0,Telenovelas
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a02k
+#EXTINF:0,Teletrak
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00v
+#EXTINF:0,UNIVERSAL CHANNEL HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a01h
+#EXTINF:0,Via X
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00s
+#EXTINF:0,Warner Channel HD
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00f
+#EXTINF:0,Zona Latina
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a04o
+#EXTINF:0,Zona Latina
+#EXTVLCOPT:network-caching=1000
+http://45.181.122.46:8090/play/a00r
